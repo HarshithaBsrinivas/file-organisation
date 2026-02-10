@@ -1,4 +1,3 @@
-# file-organisation
 # File Organizer
 
 A Python program that organizes files in a folder by their type.
